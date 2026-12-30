@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="195" height="171" viewBox="63 419 195 171" role="img" aria-label="DIREMOTIN — SOLUSI CERDAS • KERJA TERARAH">
+<defs>
+    <linearGradient id="emblem-shading" x1="85" y1="512" x2="248" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a90008"/>
+      <stop offset="0.5" stop-color="#d5090b"/>
+      <stop offset="0.8" stop-color="#e20b0c"/>
+      <stop offset="1" stop-color="#c90008"/>
+    </linearGradient>
+    <linearGradient id="emblem-edge" x1="155" y1="512" x2="248" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a90008"/>
+      <stop offset="0.7" stop-color="#d5090b"/>
+      <stop offset="1" stop-color="#ed171b"/>
+    </linearGradient>
+    <linearGradient id="emblem-fold" x1="85" y1="512" x2="150" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a90008"/>
+      <stop offset="0.6" stop-color="#c90009"/>
+      <stop offset="1" stop-color="#e20b0c"/>
+    </linearGradient>
+  </defs>
+<g id="emblem">
+    <path fill="url(#emblem-edge)" d="M69 425 82 428 180 428C222 433 250 461 250 500 250 546 210 582 155 584L96 583 130 550 155 549C189 549 211 529 211 500 211 473 193 459 168 459L101 458Z"/>
+    <path fill="url(#emblem-shading)" d="M70 426 82 429 180 429C221 434 248 462 248 500 248 545 209 580 155 582L97 582 131 551 155 550C190 550 213 529 213 500 213 472 194 457 168 457L102 457Z"/>
+    <path fill="url(#emblem-fold)" d="M94 471C115 473 138 483 149 496 152 499 149 505 146 512 135 536 110 562 78 583 88 560 94 520 94 471Z"/>
+    <path fill="#e20b0c" d="M94 471C115 473 138 483 149 496 152 499 149 505 146 512 135 536 110 562 78 583 110 555 130 525 135 504 139 490 115 476 94 471Z"/>
+  </g>
+</svg>
